@@ -1,0 +1,4 @@
+technique,clusters,points_used,silhouette,davies_bouldin
+K-Means (outliers excluded from fit),9,5318,0.446675777265323,0.7315301693045808
+Gaussian Mixture,9,5318,0.43460610747206274,0.7703725625864766
+DBSCAN (noise removed),2,4523,0.5887138123127569,0.6561290413234692

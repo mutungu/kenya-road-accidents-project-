@@ -1,0 +1,21 @@
+step,rows_affected,action
+crash_id formatting,61,stripped whitespace and upper-cased
+latitude text cleanup,87,"stripped spaces, comma decimal -> dot, converted to float"
+longitude text cleanup,59,"stripped spaces, comma decimal -> dot, converted to float"
+swapped lat/lon,54,swapped back
+coordinates outside study area,185,"set to missing (zeros, impossible values)"
+unparseable / impossible dates,24,set to missing (e.g. 30 Feb)
+non-standard date formats,303,parsed and standardised
+dates outside 2012-08 to 2023-07,31,set to missing (future dates)
+crash_date mismatch,119,re-derived from crash_datetime
+n_crash_reports text,52,words converted to numbers
+n_crash_reports invalid,91,negative / extreme values set to missing
+n_crash_reports missing,155,filled with the median; flag column added
+contains_fatality_words,94,missing flag assumed False (no mention)
+contains_pedestrian_words,95,missing flag assumed False (no mention)
+contains_matatu_words,95,missing flag assumed False (no mention)
+contains_motorcycle_words,94,missing flag assumed False (no mention)
+missing coordinates or time,708,rows dropped
+exact duplicates,165,dropped
+near duplicates,109,"dropped (same minute, within ~150 m)"
+duplicate crash_id,0,dropped

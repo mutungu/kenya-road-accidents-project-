@@ -1,0 +1,6 @@
+method,flagged,impossible_values_caught,plausible_values_wrongly_flagged,impossible_values_missed
+Domain rule (1-50),91,91,0,0
+IQR 1.5x,776,91,685,0
+Z-score |z|>3,32,32,0,59
+Modified z (MAD),0,0,0,91
+Percentile 1-99,91,91,0,0
