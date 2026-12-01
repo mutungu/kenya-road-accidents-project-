@@ -147,3 +147,15 @@ The data stops at 2023: the source was collected from the Ma3Route Twitter accou
 
 ## License
 MIT. See [LICENSE](LICENSE).
+
+## Explainability (notebook 08)
+
+`notebooks/08_explainability.ipynb` explains the Random Forest with SHAP and LIME (single prediction, global importance, a false negative) and tests replacing the grid coordinates with 26/52-week crash history. Figures and tables are in `outputs/xai/`.
+
+## Dashboard
+
+A static dashboard (map, trends, model comparison, fairness audit) is in `dashboard/`. Run it locally:
+
+```bash
+cd dashboard && python -m http.server 8000   # then open http://localhost:8000
+```

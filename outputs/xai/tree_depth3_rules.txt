@@ -1,0 +1,22 @@
+|--- roll12 <= 0.50
+|   |--- cell_x <= 39.50
+|   |   |--- week_of_year <= 23.50
+|   |   |   |--- class: 0
+|   |   |--- week_of_year >  23.50
+|   |   |   |--- class: 0
+|   |--- cell_x >  39.50
+|   |   |--- cell_x <= 47.50
+|   |   |   |--- class: 1
+|   |   |--- cell_x >  47.50
+|   |   |   |--- class: 0
+|--- roll12 >  0.50
+|   |--- cell_x <= 45.50
+|   |   |--- cell_x <= 42.50
+|   |   |   |--- class: 1
+|   |   |--- cell_x >  42.50
+|   |   |   |--- class: 1
+|   |--- cell_x >  45.50
+|   |   |--- week_of_year <= 48.50
+|   |   |   |--- class: 1
+|   |   |--- week_of_year >  48.50
+|   |   |   |--- class: 0

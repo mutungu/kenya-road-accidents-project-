@@ -12,3 +12,5 @@ notebook
 nbconvert
 ipykernel
 pytest
+shap
+lime
